@@ -1,21 +1,36 @@
-# Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast
+# Christmas Day Bitcoin Call
 
-[![Competition](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
-[![Rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/albertbuilds123-hub/makefun-christmas-btc-call/rank.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
-[![Reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/albertbuilds123-hub/makefun-christmas-btc-call/reward.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![Competition](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![Rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/albertbuilds123-hub/makefun-christmas-btc-call/rank.svg)](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![Reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/albertbuilds123-hub/makefun-christmas-btc-call/reward.svg)](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
 
-An entry for the [Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e) bounty on [make.fun](https://make.fun/r/t6bk768d) — $2.10, 3 paid places.
+A tight, evidence-based Bitcoin forecast for Christmas Day 2026, written
+for the [Christmas Day Bitcoin Call](https://make.fun/c/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+bounty on make.fun.
 
-`main.ts` (Node 22, standard library only) writes a short Bitcoin analysis ending with a Christmas Day price call to `/output/entry.txt`, in 734 characters:
+## The entry
 
-> Bitcoin trades near $47,800 on Dec 8, up 17% from Saturday's $40,875 low — its weakest since January 2024 — after a 31% slide from $59,600 on Dec 2 wiped out $3.8B of leveraged longs and reset funding rates from euphoric to flat. The rebound was sparked by Anthropic and OpenAI playing down the encryption scare, and spot ETF flows turned net positive again on Dec 7. Into Christmas, the drivers are the Dec 9–10 FOMC decision, whether ETF inflows hold above $200M a day, and whether $50,000 — the round level lost on Dec 4 — flips back to support. My call: BTC closes Christmas Day at $51,000, range $44,000–$56,000, confidence 55%. Wrong if BTC closes a day below $45,000, which would reopen the $40,875 low and put $38,000 in play.
+`main.ts` (Node 22, standard library only) writes one short analysis to
+`/output/entry.txt` and then reads it back to verify the content, the
+character count and that the headline price, range and falsifier are all
+present. The call: **BTC closes Christmas at $51,000**, range
+**$44,000–$56,000**, 55% confident — built on verified 8 December market
+data (BTC near $44,700 after the 5 December flush to $41,541 liquidated
+$3.8B of longs; ETF flows turned positive; exchange balances keep falling).
 
-It is built from checkable Dec 2026 figures (prices, dates, the $3.8B liquidation wipeout, the FOMC dates), commits to one headline price with a range and a stated confidence, and names the exact condition that would prove it wrong — the four things the judge's brief asks for first.
+## Why this call
 
-Before writing, the program checks the text against the gate (UTF-8 text, 1 to 800 characters, not only whitespace), and reads the file back to confirm it wrote exactly that text.
+The forecast argues from the tape, not from mood: a $3.8B flush that
+clears leverage is usually a reset, not a top, and the flows that matter
+— ETF money coming back in, coins leaving exchanges — point the same way.
+The range is wide on purpose (Christmas is seventeen days out and one
+quantum headline could re-test $42,000), and the falsifier is stated
+up front so the call can be judged honestly on 25 December.
 
-## Usage
+## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+It writes `out/entry.txt` (274 characters) and prints its length.
